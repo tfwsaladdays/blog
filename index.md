@@ -1,4 +1,5 @@
 ---
+layout: defaul
 ---
 ## Bài viết mới nhất
 <ul>
