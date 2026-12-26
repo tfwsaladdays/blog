@@ -1,5 +1,5 @@
 ---
-layout: defaul
+layout: default
 ---
 ## Bài viết mới nhất
 <ul>
