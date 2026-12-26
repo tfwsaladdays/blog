@@ -1,6 +1,6 @@
 title: Salad Days
 description: #fakeittillyoumakeit
-theme: jekyll-theme-leap-day
+theme: minima
 url: "https://tfwsaladdays.github.io"
 baseurl: "/blog"
 timezone: Asia/Ho_Chi_Minh
