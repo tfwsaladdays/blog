@@ -1,0 +1,14 @@
+body { margin: 0; background: #fffbef; color: #5b4038; font: 20px/1.6 'Patrick Hand', cursive; }
+.banner { display: block; width: 100%; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 48px; margin: 0 4%; padding: 8px; border-bottom: 3px solid #c46f62; font-size: 24px; }
+a, summary { color: #c46f62; text-decoration: none; cursor: pointer; }
+summary { list-style: none; }
+summary::-webkit-details-marker { display: none; }
+details { position: relative; }
+details div { position: absolute; z-index: 1; background: #fffbef; border: 2px solid #c46f62; border-radius: 12px; padding: 8px 16px; white-space: nowrap; }
+details div a { display: block; }
+.slogan { text-align: center; color: #c46f62; font-size: 24px; }
+main { max-width: 700px; margin: auto; padding: 0 20px 60px; }
+h1, h2 { color: #8fae1f; }
+main img { max-width: 100%; border-radius: 16px; }
+.task-list { list-style: none; padding-left: 0; }
