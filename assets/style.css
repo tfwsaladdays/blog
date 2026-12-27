@@ -13,3 +13,10 @@ h1, h2 { color: #8fae1f; }
 main img { max-width: 100%; }
 .task-list { list-style: none; padding-left: 0; }
 @media (max-width: 600px) { .block, .block.reverse { flex-direction: column; } .block img { width: 100%; } }
+summary { list-style: none; cursor: pointer; color: #7a9a14; }
+summary::-webkit-details-marker { display: none; }
+details { position: relative; }
+details div { position: absolute; z-index: 1; background: #fffbef; border: 2px solid #8fae1f; border-radius: 12px; padding: 8px 16px; white-space: nowrap; }
+details div a { display: block; }
+header img { width: 220px; }
+@media (max-width: 600px) { header img { width: 140px; } }
