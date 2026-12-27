@@ -1,6 +1,6 @@
 ---
 layout: default
-title: linh ta linh tinh
+title: random-stuff
 permalink: /nhat-ky/
 ---
 <ul>
