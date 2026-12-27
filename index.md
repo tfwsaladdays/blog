@@ -3,7 +3,7 @@ layout: default
 ---
 <div class="block">
   <img src="{{ '/assets/images/home-1.jpg' | relative_url }}" alt="">
-  <p>about me: <br>Phương Dung <br>☆2007 <br>☆aquarius <br>☆intj-t <br>☆yellow </p>
+  <p>about me: <br>Phương Dung <br>☆ 2007 <br>☆ aquarius <br>☆ intj-t </p>
 </div>
 
 <div class="block reverse">
