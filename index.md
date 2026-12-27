@@ -3,12 +3,12 @@ layout: default
 ---
 <div class="block">
   <img src="{{ '/assets/images/home-1.jpg' | relative_url }}" alt="">
-  <p>Viết gì đó ở đây...</p>
+  <p>about me: <br>Phương Dung <br>☆2007 <br>☆aquarius <br>☆intj-t <br>☆yellow </p>
 </div>
 
 <div class="block reverse">
   <img src="{{ '/assets/images/home-2.jpg' | relative_url }}" alt="">
-  <p>Viết gì đó ở đây...</p>
+  <p>about this blog: <br>a notebook for my 20s <br>and #fakeittillyoumakeit </p>
 </div>
 
 ## Bài viết mới nhất
