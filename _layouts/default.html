@@ -5,24 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <link rel="icon" href="{{ '/assets/images/logo.png.png' | relative_url }}">
-  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
-  <a href="{{ '/' | relative_url }}">
-    <img class="banner" src="{{ '/assets/images/banner.jpg.jpeg' | relative_url }}" alt="Salad days">
-  </a>
+  <header>
+    <a href="{{ '/' | relative_url }}"><img src="{{ '/assets/images/logo.png.png' | relative_url }}" alt="Salad days"></a>
+    <p>“CÂU TRÍCH DẪN”</p>
+  </header>
   <nav>
-    <a href="{{ '/' | relative_url }}">Home</a>
-    <a href="{{ '/gioi-thieu/' | relative_url }}">:D</a>
-    <details>
-      <summary>đôi mươi ∨</summary>
-      <div>
-        <a href="{{ '/bucket-list/' | relative_url }}">bucket list</a>
-        <a href="{{ '/tam-su/' | relative_url }}">tâm sự tâm tình</a>
-      </div>
-    </details>
-    <a href="{{ '/nhat-ky/' | relative_url }}">linh ta linh tinh</a>
+    <a href="{{ '/' | relative_url }}">home</a>
+    <a href="{{ '/twenty-something/' | relative_url }}">twenty-something</a>
+    <a href="{{ '/nhat-ky/' | relative_url }}">random-stuff</a>
   </nav>
   <main>
     {% if page.title %}<h1>{{ page.title }}</h1>{% endif %}
