@@ -1,4 +1,4 @@
-body { margin: 0; background: #fffbef; color: #4f5d2f; font: 18px/1.7 'Mali', cursive }
+body { margin: 0; background: #fffbef; color: #4f5d2f; font: 18px/1.7 'Mali', cursive; }
 a { color: #7a9a14; text-decoration: none; }
 header { display: flex; align-items: center; gap: 24px; max-width: 900px; margin: auto; padding: 20px; }
 header img { width: 120px; display: block; }
